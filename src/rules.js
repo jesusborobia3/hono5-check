@@ -18,6 +18,11 @@ function scanText (text, file, opts = {}) {
   const lexed = lex(text)
   const { code, strings } = lexed
   const lineOf = lineIndex(text)
+  // Only a standalone directive in a real comment on lines 1–10 can suppress a local file.
+  // Packages on npm must not use it to hide runtime incompatibilities.
+  if (!opts.published && lexed.comments.some(({ start, value }) =>
+    /^\s*(?:\*\s*)?hono5-check-disable\s*$/.test(value) &&
+    lineOf(start + value.indexOf('hono5-check-disable')) <= 10)) return []
   const lines = text.split('\n')
   const found = []
   const add = (level, rule, pos, message, extra) => {

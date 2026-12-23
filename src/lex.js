@@ -1,7 +1,7 @@
 'use strict'
 // Just enough of a JavaScript tokenizer to tell code from comments, strings and
 // templates. Returns `code` (same length as the input, with comments and literal
-// contents blanked) and the list of quoted strings with their position.
+// contents blanked) and the lists of quoted strings and comments with their positions.
 // Without this, an example in a JSDoc block or a scaffolding template would count
 // as a real import.
 
@@ -10,6 +10,7 @@ const REGEX_BEFORE = /(?:^|[(,=:[!&|?{};+\-*%~^<>]|\b(?:return|typeof|case|in|of
 function lex (src) {
   const out = src.split('')
   const strings = []
+  const comments = []
   const blank = (a, b) => { for (let k = a; k < b; k++) if (out[k] !== '\n') out[k] = ' ' }
   const stack = [] // one entry per open `${`: the brace depth inside it
   let i = 0
@@ -33,10 +34,12 @@ function lex (src) {
     if (c === '/' && src[i + 1] === '/') {
       let j = src.indexOf('\n', i)
       if (j === -1) j = n
+      comments.push({ start: i + 2, value: src.slice(i + 2, j) })
       blank(i, j); i = j
     } else if (c === '/' && src[i + 1] === '*') {
-      let j = src.indexOf('*/', i + 2)
-      j = j === -1 ? n : j + 2
+      const end = src.indexOf('*/', i + 2)
+      const j = end === -1 ? n : end + 2
+      comments.push({ start: i + 2, value: src.slice(i + 2, end === -1 ? n : end) })
       blank(i, j); i = j
     } else if (c === '"' || c === "'") {
       let j = i + 1
@@ -64,7 +67,7 @@ function lex (src) {
       if (src[j] === '/') { blank(i + 1, j); i = j + 1 } else i++
     } else i++
   }
-  return { code: out.join(''), strings }
+  return { code: out.join(''), strings, comments }
 }
 
 function lineIndex (src) {
