@@ -1,1 +1,362 @@
-[]
+[
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "hono-openapi",
+  "from": "excluded-breaks",
+  "to": "clean",
+  "version": "1.7.0",
+  "prevVersion": "1.6.0"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "hono-rate-limiter",
+  "from": "excluded",
+  "to": "clean",
+  "version": "0.5.5",
+  "prevVersion": "0.5.4"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@mastra/hono",
+  "from": "excluded",
+  "to": "clean",
+  "version": "1.7.33",
+  "prevVersion": "1.7.31"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "void",
+  "from": "own-copy",
+  "to": "clean",
+  "version": "1.19.1",
+  "prevVersion": "1.17.1"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@zukhruf/authentication",
+  "from": "excluded",
+  "to": "clean",
+  "version": "0.8.714",
+  "prevVersion": "0.8.607"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "ugly-app",
+  "from": "own-copy",
+  "to": "clean",
+  "version": "0.1.1192",
+  "prevVersion": "0.1.1151"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "backlog-mcp-server",
+  "from": "own-copy",
+  "to": "clean",
+  "version": "0.26.0",
+  "prevVersion": "0.25.0"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "drizzle-cube",
+  "from": "excluded",
+  "to": "clean",
+  "version": "0.19.0",
+  "prevVersion": "0.18.0"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@deepagents/agent",
+  "from": "own-copy",
+  "to": "clean",
+  "version": "7.124.1",
+  "prevVersion": "7.114.10"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@deepagents/devtool",
+  "from": "own-copy",
+  "to": "clean",
+  "version": "7.124.1",
+  "prevVersion": "7.114.10"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@sdk-it/hono",
+  "from": "own-copy",
+  "to": "clean",
+  "version": "0.53.43",
+  "prevVersion": "0.53.10"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@sveltia/cms-additions",
+  "from": "clean",
+  "to": "own-copy",
+  "version": "1.5.0",
+  "prevVersion": "1.3.3"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@geekity/cms",
+  "from": "own-copy",
+  "to": "clean",
+  "version": "0.77.0",
+  "prevVersion": "0.69.0"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@conao3/apollo-server-integration-hono",
+  "from": "excluded",
+  "to": "clean",
+  "version": "0.2.0",
+  "prevVersion": "0.1.3"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@n8io/baseline-http",
+  "from": "excluded-partial",
+  "to": "clean",
+  "version": "8.1.0",
+  "prevVersion": "6.1.1"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@n8io/baseline-authn-server",
+  "from": "excluded",
+  "to": "clean",
+  "version": "2.0.6",
+  "prevVersion": "2.0.3"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@metalabel/dfos-web-relay",
+  "from": "excluded",
+  "to": "clean",
+  "version": "0.55.2",
+  "prevVersion": "0.55.1"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "bezzie",
+  "from": "excluded",
+  "to": "clean",
+  "version": "1.8.2",
+  "prevVersion": "1.7.0"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "hono-kit",
+  "from": "excluded",
+  "to": "clean",
+  "version": "0.20.0",
+  "prevVersion": "0.18.1"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@tatara/http",
+  "from": "excluded",
+  "to": "clean",
+  "version": "0.10.0",
+  "prevVersion": "0.9.0"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@dodopayments/hono",
+  "from": "excluded",
+  "to": "clean",
+  "version": "0.4.0",
+  "prevVersion": "0.2.11"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@asenajs/hono-adapter",
+  "from": "partial",
+  "to": "clean",
+  "version": "5.3.2",
+  "prevVersion": "5.3.0"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@joint-ops/hitlimit-bun",
+  "from": "clean",
+  "to": "partial",
+  "version": "2.0.0",
+  "prevVersion": "1.5.0"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "tinyfish-mcp",
+  "from": "own-copy",
+  "to": "clean",
+  "version": "1.2.1",
+  "prevVersion": "1.1.4"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@napuketto/network",
+  "from": "own-copy",
+  "to": "clean",
+  "version": "1.0.0",
+  "prevVersion": "0.7.4"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@takuhon/api",
+  "from": "own-copy",
+  "to": "clean",
+  "version": "1.5.1",
+  "prevVersion": "1.4.8"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@nano_kit/testing",
+  "from": "excluded",
+  "to": "clean",
+  "version": "6.0.0",
+  "prevVersion": "5.1.0"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@tatara/observability",
+  "from": "excluded",
+  "to": "clean",
+  "version": "0.6.0",
+  "prevVersion": "0.5.0"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@tatara/i18n",
+  "from": "excluded",
+  "to": "clean",
+  "version": "0.6.0",
+  "prevVersion": "0.5.1"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@ingram-tech/nk-api",
+  "from": "partial",
+  "to": "clean",
+  "version": "0.5.1",
+  "prevVersion": "0.4.1"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@hono-contract/core",
+  "from": "excluded",
+  "to": "clean",
+  "version": "0.5.0",
+  "prevVersion": "0.2.3"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@takuhon/cloudflare",
+  "from": "own-copy",
+  "to": "clean",
+  "version": "1.5.1",
+  "prevVersion": "1.4.8"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@takuhon/vercel",
+  "from": "own-copy",
+  "to": "clean",
+  "version": "1.5.1",
+  "prevVersion": "1.4.8"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@kubohiroya/turbowarp-cloudflare-worker",
+  "from": "own-copy",
+  "to": "clean",
+  "version": "0.9.6",
+  "prevVersion": "0.9.5"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@tslock/hono",
+  "from": "excluded",
+  "to": "clean",
+  "version": "2.6.0",
+  "prevVersion": "2.5.0"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@saurbit/hono-oauth2",
+  "from": "excluded",
+  "to": "clean",
+  "version": "0.2.0",
+  "prevVersion": "0.1.13"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@ops-ai/toggly-hono",
+  "from": "excluded",
+  "to": "clean",
+  "version": "0.6.0",
+  "prevVersion": "0.5.0"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@kvesto/server",
+  "from": "own-copy",
+  "to": "clean",
+  "version": "0.5.0",
+  "prevVersion": "0.3.0"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@i2bskn/workers-app-core",
+  "from": "excluded",
+  "to": "clean",
+  "version": "0.7.0",
+  "prevVersion": "0.6.1"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@alphatique/hono-fetch",
+  "from": "excluded",
+  "to": "clean",
+  "version": "2.2.0",
+  "prevVersion": "2.1.0"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@mmtq/hono-swagger",
+  "from": "excluded",
+  "to": "clean",
+  "version": "1.0.0-rc.2",
+  "prevVersion": "1.0.0-beta.0"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "react-router-hono",
+  "from": "excluded",
+  "to": "clean",
+  "version": "0.3.0",
+  "prevVersion": "0.2.0"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@reaatech/a2a-reference-server",
+  "from": "own-copy",
+  "to": "clean",
+  "version": "0.3.1",
+  "prevVersion": "0.2.0"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "vite-plugin-hono-jsx",
+  "from": "excluded",
+  "to": "clean",
+  "version": "0.1.1",
+  "prevVersion": "0.1.0"
+ },
+ {
+  "date": "2026-12-23T14:24:58.876Z",
+  "name": "@spudlabs/guardis-hono",
+  "from": "excluded",
+  "to": "clean",
+  "version": "0.2.0",
+  "prevVersion": "0.0.9"
+ }
+]
