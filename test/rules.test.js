@@ -131,6 +131,33 @@ test('disable comments', () => {
   assert.deepStrictEqual(rules("import 'hono/bun' // hono5-check-disable-line\n// hono5-check-disable-next-line\nimport 'hono/deno'"), [])
 })
 
+test('whole-file disable works only in a real top-of-file comment', () => {
+  const bad = "import 'hono/bun'\nimport 'hono/deno'"
+  for (const directive of ['/* hono5-check-disable */', '// hono5-check-disable', '/*\n * hono5-check-disable\n */']) {
+    assert.deepStrictEqual(rules(directive + '\n' + bad), [])
+    assert.strictEqual(rules(directive + '\n' + bad, { published: true }).length, 2)
+  }
+  assert.deepStrictEqual(rules('\n'.repeat(9) + '/* hono5-check-disable */\n' + bad), [])
+  assert.deepStrictEqual(rules('\n'.repeat(10) + '/* hono5-check-disable */\n' + bad), [
+    '12:error:removed-entry', '13:error:removed-entry'
+  ])
+  assert.strictEqual(rules('\n'.repeat(9) + '/*\n hono5-check-disable */\n' + bad).length, 2)
+})
+
+test('directive-looking strings, templates, regexes and prose do not suppress files', () => {
+  const bad = "import 'hono/bun'\nimport 'hono/deno'"
+  for (const text of [
+    "const text = '/* hono5-check-disable */'",
+    'const text = `/* hono5-check-disable */`',
+    'const text = /\\/\\* hono5-check-disable \\*\\//',
+    '// Mention hono5-check-disable in the docs',
+    '/* hono5-check-disable-line */'
+  ]) {
+    assert.strictEqual(rules(text + '\n' + bad).length, 2, text)
+  }
+  assert.deepStrictEqual(rules('// hono5-check-disable-next-line\n' + bad), ['3:error:removed-entry'])
+})
+
 test('import clauses', () => {
   const i = imports(lex("import a from 'a'\nimport { b } from 'b'\nimport type { c } from 'c'\nimport 'd'"))
   assert.deepStrictEqual(i.map((x) => [x.spec, !!x.typeOnly]), [['a', false], ['b', false], ['c', true], ['d', false]])

@@ -26,6 +26,20 @@ test('open peer range and a removed entry in the main file', () => {
   assert.deepStrictEqual(got(dir), ['package.json:3:error:dependency-breaks'])
 })
 
+test('generated local files can opt out without hiding installed dependency breakage', () => {
+  const generated = "/* hono5-check-disable */\nimport 'hono/bun'"
+  const dir = project({
+    ...root, ...hono('4.13.0'),
+    ...plugin({ peerDependencies: { hono: '>=4' } }, generated),
+    'src/generated.ts': generated
+  })
+  try {
+    assert.deepStrictEqual(got(dir), ['package.json:3:error:dependency-breaks'])
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true })
+  }
+})
+
 test('the same entry in an optional subpath is only a warning', () => {
   const dir = project({ ...root, ...hono('4.13.0'), ...plugin({ peerDependencies: { hono: '>=4' }, exports: { '.': './index.js', './bun': './bun.js' } }, "import './core.js'"), 'node_modules/plug/core.js': '', 'node_modules/plug/bun.js': "import { serveStatic } from 'hono/bun'" })
   assert.deepStrictEqual(got(dir), ['package.json:3:warning:dependency-may-break'])

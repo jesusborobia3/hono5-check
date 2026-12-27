@@ -54,7 +54,7 @@ hono5-check [paths...] [--root <dir>] [--format text|json|github|markdown|sarif]
             [--ignore <package or rule>] [--rule <rule>] [--strict]
 ```
 
-`--ignore` and `--rule` can be given more than once; `--rule` runs only the rules you name, which helps when you fix them one at a time. Exit code 1 if there are errors (with `--strict`, warnings too). To skip a line, add `// hono5-check-disable-line` or put `// hono5-check-disable-next-line` above it.
+`--ignore` and `--rule` can be given more than once; `--rule` runs only the rules you name, which helps when you fix them one at a time. Exit code 1 if there are errors (with `--strict`, warnings too). To skip a line, add `// hono5-check-disable-line` or put `// hono5-check-disable-next-line` above it. To skip a generated source file, put `/* hono5-check-disable */` or `// hono5-check-disable` on one of its first ten lines. The whole-file directive must be a comment containing only that directive and does not apply to installed packages.
 
 ## GitHub Action
 
