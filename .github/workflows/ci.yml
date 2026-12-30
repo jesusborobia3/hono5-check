@@ -18,11 +18,11 @@ jobs:
       # The behaviour tests run the real packages; they skip themselves on Node 18.
       - name: Get hono 4 and 5
         run: |
-          for v in 4.13.27 5.0.3; do
+          for v in 4.13.28 5.0.7; do
             npm install --prefix "$RUNNER_TEMP/h$v" --no-save --ignore-scripts --no-audit --no-fund --engine-strict=false "hono@$v"
           done
       - run: npm test
         env:
-          HONO4: ${{ runner.temp }}/h4.13.27/node_modules/hono
-          HONO5: ${{ runner.temp }}/h5.0.3/node_modules/hono
+          HONO4: ${{ runner.temp }}/h4.13.28/node_modules/hono
+          HONO5: ${{ runner.temp }}/h5.0.7/node_modules/hono
       - run: node index/site.js data "$RUNNER_TEMP/site"

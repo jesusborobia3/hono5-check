@@ -1,6 +1,6 @@
 'use strict'
 // What Hono 5 removed or changed, applied to one source file. Every rule here was
-// run against the published 4.13.27 and 5.0.3 packages (see test/behaviour.test.js).
+// run against the published 4.13.28 and 5.0.7 packages (see test/behaviour.test.js).
 
 const { lex, lineIndex, imports, importedNames } = require('./lex')
 const DATA = require('../data/hono5.json')
@@ -98,7 +98,7 @@ function scanText (text, file, opts = {}) {
   }
 
   // Since v5 the request goes back to the middleware's own route after next(), so reading the
-  // route or its parameters there no longer gives those of the handler. Not in the official guide.
+  // route or its parameters there no longer gives those of the handler.
   const nexts = []
   each(/\bawait\s+next\s*\(\s*\)/g, (m) => {
     const end = m.index + m[0].length
@@ -139,6 +139,9 @@ function scanText (text, file, opts = {}) {
         if (afterNext(m.index)) add('warning', 'route-after-next', m.index, 'After await next(), routePath(c) returns the path of this middleware in Hono 5 (e.g. "/*"), not the one of the handler. Use routePath(c, -1) for the last matched route.')
       })
     }
+    each(/(?<![\w$])(?:c|ctx|context)\s*\.\s*req\s*\.\s*routeIndex\b(?!\s*=(?!=))/g, (m) => {
+      if (afterNext(m.index)) add('warning', 'route-after-next', m.index, 'After await next(), c.req.routeIndex is the index of this middleware\'s own route in Hono 5, not of the one that responded.')
+    })
     // .use('/projects/:id/*', async (c, next) => { await next(); c.req.param('id') }) keeps working
     const ownParam = (m) => {
       const key = strings.find((x) => x.start >= m.index + m[0].length)

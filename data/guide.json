@@ -1,6 +1,6 @@
 {
  "source": "https://raw.githubusercontent.com/honojs/hono/main/docs/MIGRATION.md",
- "checked": "2026-12-16",
+ "checked": "2026-12-30",
  "sections": {
   "(intro)": "af9852cfe8a3",
   "ESM only": "46905de68ecb",
@@ -14,7 +14,7 @@
   "Wildcard matching is the same in every router": "092653259797",
   "Signed cookies include the cookie name in the signature": "20c136213fa5",
   "JSX attributes accept a signal": "55ab3cb26785",
-  "Runtime adapters moved to `@hono/*` packages": "418161d6adf9",
-  "Removal of deprecated features": "1f9e529b0284"
+  "Runtime adapters moved to `@hono/*` packages": "813b6333160f",
+  "Removal of deprecated features": "d523408e6a52"
  }
 }

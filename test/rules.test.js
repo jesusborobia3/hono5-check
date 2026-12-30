@@ -171,6 +171,14 @@ test('route and params read after await next()', () => {
   assert.match(scanText(pre + 'app.use(async (c, next) => { await next(); log(c.req.routePath) })', 'a.ts')[0].message, /routePath\(c, -1\)/)
 })
 
+test('c.req.routeIndex read after await next()', () => {
+  const pre = "import { matchedRoutes } from 'hono/route'\n"
+  const mw = (body) => rules(pre + `const mw = async (c, next) => {\n${body}\n}`)
+  assert.deepStrictEqual(mw('await next()\n log(matchedRoutes(c)[c.req.routeIndex])'), ['4:warning:route-after-next'])
+  assert.deepStrictEqual(mw('log(c.req.routeIndex)\n await next()'), [])
+  assert.deepStrictEqual(mw('await next()\n c.req.routeIndex = 0'), [])
+})
+
 test('await next() in another function or before an early return does not count', () => {
   const pre = "import { Hono } from 'hono'\n"
   assert.deepStrictEqual(rules(pre + 'const gate = async (c, next) => {\n await next()\n}\napp.get("/:id", async (c) => { if (a) { return f(c.req.param("id")) } })'), [])

@@ -27,7 +27,7 @@ src/index.ts:3  error  removed-entry
 | Rule | With Hono 5 |
 |---|---|
 | `signed-cookie` | Cookies signed by v4 fail verification, so those users are signed out once |
-| `route-after-next` | After `await next()`, `routePath(c)` returns the middleware's own path and `c.req.param()` lacks the handler's parameters. Not in the migration guide |
+| `route-after-next` | After `await next()`, `routePath(c)` returns the middleware's own path and `c.req.param()` lacks the handler's parameters; `c.req.routeIndex` points to the middleware again |
 | `removed-req-property` | `c.req.routePath` and `c.req.matchedRoutes` are `undefined` |
 | `bearer-auth-option` | `noAuthenticationHeaderMessage` and friends are ignored |
 | `ssg-hook` | `toSSG(app, fs, { beforeRequestHook })` ignores the hook, so pages you filtered out are written |
@@ -150,7 +150,7 @@ Inputs: `root`, `paths`, `ignore`, `strict` and `summary`.
 
 ## How the rules were checked
 
-Against the published `hono@4.13.27` and `hono@5.0.3`. `test/behaviour.test.js` runs both and compares them; point it to your copies with `HONO4=… HONO5=… npm test` on Node 22.12 or later.
+Against the published `hono@4.13.28` and `hono@5.0.7`. `test/behaviour.test.js` runs both and compares them; point it to your copies with `HONO4=… HONO5=… npm test` on Node 22.12 or later.
 
 ## Limits
 

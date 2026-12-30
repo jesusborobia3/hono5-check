@@ -93,6 +93,19 @@ test('bearer auth, SSG hooks and signed cookies change in silence', { skip }, as
   assert.deepStrictEqual(read, ['v', false])
 })
 
+test('after next(), c.req.routeIndex goes back to the middleware', { skip }, async () => {
+  const r = await both(async (d) => {
+    const { Hono } = await load(d, 'index.js')
+    const app = new Hono()
+    let seen
+    app.use('*', async (c, next) => { await next(); seen = c.req.routeIndex })
+    app.get('/u/:id', (c) => c.text('ok'))
+    await app.request('/u/7')
+    return seen
+  })
+  assert.deepStrictEqual(r, [1, 0])
+})
+
 test('after next(), the request is back on the middleware route', { skip }, async () => {
   const r = await both(async (d) => {
     const { Hono } = await load(d, 'index.js')
