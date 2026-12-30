@@ -1,5 +1,205 @@
 [
  {
+  "date": "2026-12-30T14:38:13.362Z",
+  "name": "@modelcontextprotocol/inspector",
+  "from": "own-copy",
+  "to": "clean",
+  "version": "2.21.0",
+  "prevVersion": "2.20.0"
+ },
+ {
+  "date": "2026-12-30T14:38:13.362Z",
+  "name": "@open-pencil/mcp",
+  "from": "own-copy",
+  "to": "clean",
+  "version": "0.19.0",
+  "prevVersion": "0.18.0"
+ },
+ {
+  "date": "2026-12-30T14:38:13.362Z",
+  "name": "@app-vitals/agent-admin",
+  "from": "own-copy",
+  "to": "clean",
+  "version": "16.18.0",
+  "prevVersion": "14.16.1"
+ },
+ {
+  "date": "2026-12-30T14:38:13.362Z",
+  "name": "@udibo/oauth2",
+  "from": "excluded",
+  "to": "clean",
+  "version": "0.139.0",
+  "prevVersion": "0.126.0"
+ },
+ {
+  "date": "2026-12-30T14:38:13.362Z",
+  "name": "home-hosted",
+  "from": "own-copy",
+  "to": "clean",
+  "version": "0.30.4",
+  "prevVersion": "0.24.9"
+ },
+ {
+  "date": "2026-12-30T14:38:13.362Z",
+  "name": "@inferdi/hono",
+  "from": "excluded",
+  "to": "clean",
+  "version": "7.0.2",
+  "prevVersion": "7.0.1"
+ },
+ {
+  "date": "2026-12-30T14:38:13.362Z",
+  "name": "@johnhenry/aimatey-http",
+  "from": "excluded",
+  "to": "clean",
+  "version": "0.7.0",
+  "prevVersion": "0.2.2"
+ },
+ {
+  "date": "2026-12-30T14:38:13.362Z",
+  "name": "@burger-editor/local",
+  "from": "own-copy",
+  "to": "clean",
+  "version": "4.0.0-alpha.82",
+  "prevVersion": "4.0.0-alpha.81"
+ },
+ {
+  "date": "2026-12-30T14:38:13.362Z",
+  "name": "lithono",
+  "from": "own-copy",
+  "to": "clean",
+  "version": "0.5.3",
+  "prevVersion": "0.2.0"
+ },
+ {
+  "date": "2026-12-30T14:38:13.362Z",
+  "name": "@fransek/start",
+  "from": "excluded-partial",
+  "to": "clean",
+  "version": "0.12.3",
+  "prevVersion": "0.6.0"
+ },
+ {
+  "date": "2026-12-30T14:38:13.362Z",
+  "name": "@znight/http",
+  "from": "excluded",
+  "to": "clean",
+  "version": "0.9.5",
+  "prevVersion": "0.9.1"
+ },
+ {
+  "date": "2026-12-30T14:38:13.362Z",
+  "name": "@passflow/node",
+  "from": "excluded",
+  "to": "clean",
+  "version": "0.4.1",
+  "prevVersion": "0.3.0"
+ },
+ {
+  "date": "2026-12-30T14:38:13.362Z",
+  "name": "emit-io-hono",
+  "from": "excluded",
+  "to": "clean",
+  "version": "5.2.0",
+  "prevVersion": "3.0.0"
+ },
+ {
+  "date": "2026-12-30T14:38:13.362Z",
+  "name": "@rolebook/server",
+  "from": "excluded",
+  "to": "clean",
+  "version": "1.4.0",
+  "prevVersion": "1.2.0"
+ },
+ {
+  "date": "2026-12-30T14:38:13.362Z",
+  "name": "zod-openapi-share",
+  "from": "excluded",
+  "to": "clean",
+  "version": "0.1.8",
+  "prevVersion": "0.1.6"
+ },
+ {
+  "date": "2026-12-30T14:38:13.362Z",
+  "name": "@rapidoc/hono",
+  "from": "excluded",
+  "to": "clean",
+  "version": "1.2.0",
+  "prevVersion": "1.0.0"
+ },
+ {
+  "date": "2026-12-30T14:38:13.362Z",
+  "name": "@ropean/sso-client",
+  "from": "own-copy",
+  "to": "clean",
+  "version": "0.1.4",
+  "prevVersion": "0.0.8"
+ },
+ {
+  "date": "2026-12-30T14:38:13.362Z",
+  "name": "hono-utils",
+  "from": "own-copy",
+  "to": "clean",
+  "version": "0.8.1",
+  "prevVersion": "0.7.4"
+ },
+ {
+  "date": "2026-12-30T14:38:13.362Z",
+  "name": "@game-infra/shared-be",
+  "from": "excluded",
+  "to": "clean",
+  "version": "0.7.0",
+  "prevVersion": "0.6.3"
+ },
+ {
+  "date": "2026-12-30T14:38:13.362Z",
+  "name": "@tinyenterprise/hono-tools",
+  "from": "own-copy",
+  "to": "clean",
+  "version": "0.1.59",
+  "prevVersion": "0.1.58"
+ },
+ {
+  "date": "2026-12-30T14:38:13.362Z",
+  "name": "@enk0ded/serve-index",
+  "from": "own-copy",
+  "to": "clean",
+  "version": "0.3.0",
+  "prevVersion": "0.2.0"
+ },
+ {
+  "date": "2026-12-30T14:38:13.362Z",
+  "name": "hono-workers-cache",
+  "from": "partial",
+  "to": "clean",
+  "version": "0.4.1",
+  "prevVersion": "0.4.0"
+ },
+ {
+  "date": "2026-12-30T14:38:13.362Z",
+  "name": "@medicomind/svelte-adapter-hono",
+  "from": "excluded",
+  "to": "clean",
+  "version": "3.0.0",
+  "prevVersion": "2.0.0"
+ },
+ {
+  "date": "2026-12-30T14:38:13.362Z",
+  "name": "@kitsuyaazuma/hono-slack-verify",
+  "from": "own-copy",
+  "to": "clean",
+  "version": "0.2.0",
+  "prevVersion": "0.1.1"
+ },
+ {
+  "date": "2026-12-30T14:38:13.362Z",
+  "name": "@derodero24/comprs-middleware",
+  "from": "excluded",
+  "to": "clean",
+  "version": "1.1.1",
+  "prevVersion": "1.1.0"
+ },
+ {
   "date": "2026-12-23T14:24:58.876Z",
   "name": "hono-openapi",
   "from": "excluded-breaks",
