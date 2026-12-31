@@ -105,6 +105,7 @@ function apply(){var t=q.value.trim().toLowerCase(),c=0;rows.forEach(function(r)
 function fromHash(){var h='';try{h=decodeURIComponent(location.hash.slice(1));}catch(e){}if(!h)return;if(document.getElementById(h)){f='all';q.value='';apply();document.getElementById(h).scrollIntoView();}else{n.textContent='"'+h+'" is not in the index';}}
 bs.forEach(function(b){b.onclick=function(){f=b.dataset.f;apply();};});q.oninput=function(){if(q.value&&f==='attention')f='all';apply();};window.addEventListener('hashchange',fromHash);apply();fromHash();})();
 </script>
+<script data-goatcounter="https://jesusbs14.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body></html>
 `
 }
